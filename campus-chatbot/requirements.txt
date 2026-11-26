@@ -1,0 +1,26 @@
+# Campus Service Chatbot with Semantic FAQ Matching
+# Python 3.11+ (tested on 3.11 - 3.13). Windows / macOS / Linux.
+
+# --- Web application -------------------------------------------------------
+streamlit>=1.38,<2.0
+
+# --- Semantic retrieval ----------------------------------------------------
+sentence-transformers>=3.0,<7.0
+# NOTE: sentence-transformers installs PyTorch (CPU wheel) automatically.
+
+# --- Vector store ----------------------------------------------------------
+chromadb>=1.0,<2.0
+
+# --- Classical retrieval / classical ML ------------------------------------
+scikit-learn>=1.4,<2.0
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+
+# --- Visualization ---------------------------------------------------------
+plotly>=5.20,<8.0
+
+# --- Configuration ---------------------------------------------------------
+python-dotenv>=1.0,<2.0
+
+# --- Testing ---------------------------------------------------------------
+pytest>=8.0,<10.0

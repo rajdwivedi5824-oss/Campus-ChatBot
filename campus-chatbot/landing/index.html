@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Campus AI — Your Campus. One Chat. Every Answer.</title>
+<meta name="description" content="Campus AI answers campus questions with three retrieval algorithms — keyword matching, TF-IDF and MiniLM semantic search — over 100 FAQs in 10 campus service categories." />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#08070D" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308070D'/%3E%3Cpath d='M6 13.2 16 8l10 5.2L16 18.4Z' fill='none' stroke='%23fff' stroke-width='1.9' stroke-linejoin='round'/%3E%3Cpath d='M10 15.4v5.2c0 1.3 2.7 2.4 6 2.4s6-1.1 6-2.4v-5.2' fill='none' stroke='%23fff' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@600&display=swap" rel="stylesheet" />
+
+<style>
+/* ===========================================================================
+   Campus AI — cinematic landing hero
+   Authored on a 1448 x 1086 reference grid: 1u = 1/1448 of the viewport width
+   or 1/1086 of the viewport height, whichever is smaller.
+   ========================================================================= */
+
+:root{
+  --u: min(100dvw / 1448, 100dvh / 1086);
+
+  --bg:           #08070D;
+  --magenta:      #F02BDB;
+  --pink:         #D946EF;
+  --violet:       #8B5CF6;
+  --lavender:     #C084FC;
+  --text:         #F8F4FC;
+  --text-2:       #B8AFC4;
+  --border:       rgba(255,255,255,.09);
+
+  /* Plate 1448 x 1086; the video is the plate mirror-padded to 16:9 (1930 x 1086).
+     Every scene element is sized from --plate-h, so the still and the video share
+     one frame and one aspect. */
+  --plate-h: calc(var(--u) * 1086);
+  --plate-w: calc(var(--plate-h) * 1448 / 1086);
+  --frame-w: calc(var(--plate-h) * 1930 / 1086);
+
+  --ease: cubic-bezier(.22,.8,.24,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; }
+
+html,body{ margin:0; padding:0; }
+
+html{ background:#000; }
+
+body{
+  min-height:100dvh;
+  background:#000;
+  color:var(--text);
+  font-family:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-synthesis-weight:none;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:clip;
+}
+
+img,video{ display:block; max-width:none; }
+
+a{ color:inherit; text-decoration:none; }
+
+::selection{ background:rgba(240,43,219,.35); color:#fff; }
+
+:focus-visible{
+  outline:2px solid var(--lavender);
+  outline-offset:4px;
+  border-radius:999px;
+}
+
+/* --------------------------------------------------------------------------
+   Eclipse — one clipped frame the size of the video (1930 x 1086). The plate is
+   shown in the middle and mirrored into the video's side padding, so the static
+   fallback and the video are the same picture edge to edge. Nothing in this
+   scene is drawn in CSS.
+   -------------------------------------------------------------------------- */
+
+.eclipse{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+  pointer-events:none;
+}
+
+.eclipse__frame{
+  position:absolute;
+  bottom:0;
+  left:50%;
+  width:var(--frame-w);
+  height:var(--plate-h);
+  transform:translate3d(-50%,0,0);
+  overflow:hidden;
+}
+
+/* Amber corona -> magenta / violet / lavender corona. */
+.eclipse__fallback,
+.eclipse__video{
+  filter: hue-rotate(258deg) saturate(1.22) brightness(.94) contrast(1.03);
+}
+
+.eclipse__fallback{
+  position:absolute;
+  inset:0;
+}
+
+.eclipse__tile{
+  position:absolute;
+  bottom:0;
+  left:50%;
+  width:var(--plate-w);
+  height:var(--plate-h);
+  transform:translate3d(-50%,0,0);
+}
+.eclipse__tile--left{ transform:translate3d(calc(-50% - var(--plate-w)),0,0) scaleX(-1); }
+.eclipse__tile--right{ transform:translate3d(calc(-50% + var(--plate-w)),0,0) scaleX(-1); }
+
+.eclipse__video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  opacity:0;
+  transition:opacity 1.1s ease;
+  will-change:opacity;
+}
+.eclipse__video.is-playing{ opacity:1; }
+
+/* --------------------------------------------------------------------------
+   Shell
+   -------------------------------------------------------------------------- */
+
+.shell{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  height:100dvh;
+  min-height:0;
+}
+
+/* --------------------------------------------------------------------------
+   Nav — top 34u, 37.7u tall
+   -------------------------------------------------------------------------- */
+
+.nav{
+  position:relative;
+  flex:0 0 auto;
+  height:calc(var(--u) * 71.7);
+  padding-top:calc(var(--u) * 34);
+  padding-right:calc(var(--u) * 62);
+  padding-left:calc(var(--u) * 68);
+  display:flex;
+  align-items:center;
+  z-index:40;
+}
+
+.brand{
+  display:inline-flex;
+  align-items:center;
+  gap:calc(var(--u) * 10);
+  margin-right:auto;
+  animation:navIn .85s var(--ease) both;
+}
+
+.brand__mark{
+  width:calc(var(--u) * 30);
+  height:calc(var(--u) * 30);
+  flex:none;
+  color:#fff;
+}
+
+.brand__name{
+  font-size:calc(var(--u) * 27.8);
+  line-height:1;
+  font-weight:640;
+  letter-spacing:-.035em;
+  color:#fff;
+}
+
+.nav__links{
+  position:absolute;
+  left:50%;
+  top:calc(var(--u) * 34);
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  gap:calc(var(--u) * 42.6);
+  height:calc(var(--u) * 37.7);
+  animation:navIn .85s var(--ease) .05s both;
+}
+
+.nav__link{
+  position:relative;
+  font-size:calc(var(--u) * 16.25);
+  line-height:1;
+  font-weight:600;
+  letter-spacing:-.01em;
+  color:rgba(248,244,252,.72);
+  transition:color .25s ease;
+  white-space:nowrap;
+}
+.nav__link::after{
+  content:"";
+  position:absolute;
+  left:0; right:0;
+  bottom:calc(var(--u) * -8);
+  height:1px;
+  background:linear-gradient(90deg, var(--magenta), var(--violet));
+  transform:scaleX(0);
+  transform-origin:50% 50%;
+  transition:transform .3s var(--ease);
+}
+.nav__link:hover{ color:#fff; }
+.nav__link:hover::after{ transform:scaleX(1); }
+
+.nav__cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  height:calc(var(--u) * 37.7);
+  padding:0 calc(var(--u) * 24);
+  border-radius:999px;
+  background:#fff;
+  color:#0A0810;
+  font-size:calc(var(--u) * 15.6);
+  font-weight:600;
+  letter-spacing:-.01em;
+  white-space:nowrap;
+  box-shadow:0 1px 0 rgba(255,255,255,.6) inset, 0 10px 30px -14px rgba(240,43,219,.55);
+  transition:box-shadow .3s ease, transform .3s ease;
+  animation:navIn .85s var(--ease) .1s both;
+}
+.nav__cta:hover{
+  transform:translateY(-1px);
+  box-shadow:0 1px 0 rgba(255,255,255,.7) inset, 0 12px 34px -10px rgba(240,43,219,.8);
+}
+
+.nav__menu{
+  display:none;
+  place-items:center;
+  width:calc(var(--u) * 37.7);
+  height:calc(var(--u) * 37.7);
+  padding:0;
+  border-radius:999px;
+  border:1px solid var(--border);
+  background:rgba(23,17,31,.6);
+  color:#fff;
+  cursor:pointer;
+  margin-left:calc(var(--u) * 10);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+}
+.nav__menu svg{ width:18px; height:18px; }
+
+/* --------------------------------------------------------------------------
+   Hero copy
+   -------------------------------------------------------------------------- */
+
+.hero{
+  position:relative;
+  flex:1 1 auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  padding-top:calc(var(--u) * 27);
+  padding-left:calc(var(--u) * 40);
+  padding-right:calc(var(--u) * 40);
+  min-height:0;
+}
+
+/* Badge ---------------------------------------------------------------- */
+
+.badge{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  gap:calc(var(--u) * 11);
+  height:calc(var(--u) * 43.9);
+  padding:0 calc(var(--u) * 21);
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,.055);
+  background:
+    radial-gradient(120% 180% at 8% 120%, rgba(240,43,219,.16), transparent 62%),
+    linear-gradient(180deg, rgba(255,255,255,.055), rgba(23,17,31,.5));
+  -webkit-backdrop-filter:blur(18px) saturate(1.25);
+  backdrop-filter:blur(18px) saturate(1.25);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.11),
+    inset -18px 14px 34px -22px rgba(240,43,219,.6),
+    0 12px 34px -24px rgba(240,43,219,.75);
+  animation:settle .95s var(--ease) .12s both;
+}
+/* rim light, lit from the lower left */
+.badge::after{
+  content:"";
+  position:absolute;
+  inset:-1px;
+  border-radius:inherit;
+  padding:1px;
+  background:linear-gradient(32deg,
+      rgba(240,43,219,.85) 0%,
+      rgba(192,132,252,.45) 22%,
+      rgba(139,92,246,.12) 46%,
+      transparent 68%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite:exclude;
+  pointer-events:none;
+}
+/* hairline sheen along the top */
+.badge::before{
+  content:"";
+  position:absolute;
+  left:12%; right:12%;
+  top:0;
+  height:1px;
+  background:linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent);
+  opacity:.7;
+  pointer-events:none;
+}
+
+.badge__dot{
+  position:relative;
+  width:calc(var(--u) * 7);
+  height:calc(var(--u) * 7);
+  flex:none;
+  border-radius:50%;
+  background:
+    radial-gradient(circle at 35% 30%, #ffffff 0%, #F7C6EE 32%, var(--magenta) 78%);
+  box-shadow:0 0 calc(var(--u) * 12) rgba(240,43,219,.9),
+             0 0 calc(var(--u) * 26) rgba(240,43,219,.45);
+}
+
+.badge__text{
+  font-size:calc(var(--u) * 15.6);
+  line-height:1;
+  font-weight:500;
+  letter-spacing:-.005em;
+  color:rgba(248,244,252,.78);
+  white-space:nowrap;
+}
+
+/* Headline ------------------------------------------------------------- */
+
+.headline{
+  margin:calc(var(--u) * 22) 0 0;
+  font-size:calc(var(--u) * 78.8);
+  line-height:calc(var(--u) * 81);
+  font-weight:750;
+  letter-spacing:-.028em;
+  color:#fff;
+  text-wrap:balance;
+}
+
+.headline .line{
+  display:block;
+  animation:rise 1s var(--ease) both;
+}
+.headline .line:nth-child(1){ animation-delay:.26s; }
+.headline .line:nth-child(2){ animation-delay:.38s; }
+
+/* Subline -------------------------------------------------------------- */
+
+.subline{
+  margin:calc(var(--u) * 18) 0 0;
+  max-width:calc(var(--u) * 980);
+  font-size:calc(var(--u) * 22.6);
+  line-height:calc(var(--u) * 36);
+  letter-spacing:.031em;
+  font-weight:400;
+  color:var(--text-2);
+  animation:fadeUp 1s var(--ease) .52s both;
+}
+
+/* Buttons -------------------------------------------------------------- */
+
+.actions{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:calc(var(--u) * 14);
+  margin-top:calc(var(--u) * 26);
+}
+
+.btn{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  height:calc(var(--u) * 55.4);
+  padding:0 calc(var(--u) * 34);
+  border-radius:999px;
+  font-size:calc(var(--u) * 17);
+  font-weight:600;
+  letter-spacing:-.01em;
+  white-space:nowrap;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease),
+             border-color .3s ease, background-color .3s ease, color .3s ease;
+}
+
+.btn--primary{
+  color:#fff;
+  background:linear-gradient(100deg, var(--magenta) 0%, var(--pink) 48%, var(--violet) 100%);
+  border:1px solid rgba(255,255,255,.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.35),
+    inset 0 -1px 0 rgba(0,0,0,.3),
+    0 10px 30px -18px rgba(240,43,219,.85);
+  animation:fadeUp .9s var(--ease) .66s both;
+}
+.btn--primary:hover{
+  transform:translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.45),
+    0 0 0 1px rgba(217,70,239,.4),
+    0 14px 44px -12px rgba(240,43,219,.85),
+    0 0 60px -12px rgba(139,92,246,.7);
+}
+.btn--primary:active{ transform:translateY(0); }
+
+/* --------------------------------------------------------------------------
+   Technology strip — 892 x 56u frosted pill
+   -------------------------------------------------------------------------- */
+
+.strip{
+  position:relative;
+  flex:0 0 auto;
+  width:calc(var(--u) * 892);
+  max-width:calc(100% - var(--u) * 40);
+  height:calc(var(--u) * 56);
+  margin-top:calc(var(--u) * 21);
+  border-radius:999px;
+  background:linear-gradient(90deg,
+      rgba(255,255,255,.015) 0%,
+      rgba(255,255,255,.085) 22%,
+      rgba(255,255,255,.095) 50%,
+      rgba(255,255,255,.085) 78%,
+      rgba(255,255,255,.015) 100%);
+  border:1px solid rgba(240,43,219,.22);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.14),
+    inset 0 -1px 0 rgba(139,92,246,.14),
+    0 18px 50px -30px rgba(240,43,219,.55);
+  -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image:linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  animation:fadeUp 1s var(--ease) .9s both;
+}
+
+.marquee__track{
+  display:flex;
+  width:max-content;
+  will-change:transform;
+  animation:marquee 46s linear infinite;
+}
+.strip:hover .marquee__track,
+.strip:focus-within .marquee__track{ animation-play-state:paused; }
+
+.marquee__group{
+  display:flex;
+  align-items:center;
+  gap:calc(var(--u) * 54);
+  padding-right:calc(var(--u) * 54);
+  flex:none;
+}
+
+.marquee__item{
+  display:inline-flex;
+  align-items:center;
+  gap:calc(var(--u) * 11);
+  color:rgba(248,244,252,.52);
+  transition:color .3s ease, opacity .3s ease;
+  white-space:nowrap;
+}
+
+.marquee__icon{
+  width:calc(var(--u) * 30);
+  height:calc(var(--u) * 30);
+  flex:none;
+  display:grid;
+  place-items:center;
+  color:rgba(248,244,252,.6);
+  transition:color .3s ease;
+}
+.marquee__icon svg{ width:100%; height:100%; }
+
+.marquee__label{
+  font-family:"Poppins", "Inter", sans-serif;
+  font-weight:600;
+  font-size:calc(var(--u) * 16);
+  line-height:1;
+  letter-spacing:.01em;
+  color:rgba(232,226,240,.62);
+  transition:color .3s ease, text-shadow .3s ease;
+}
+
+.marquee__item:hover .marquee__icon{ color:var(--lavender); }
+.marquee__item:hover .marquee__label{
+  color:#fff;
+  text-shadow:0 0 18px rgba(240,43,219,.55);
+}
+
+/* --------------------------------------------------------------------------
+   Motion
+   -------------------------------------------------------------------------- */
+
+@keyframes navIn{
+  from{ opacity:0; }
+  to{ opacity:1; }
+}
+@keyframes settle{
+  from{ opacity:0; transform:translateY(calc(var(--u) * -10)) scale(.97); }
+  to{ opacity:1; transform:translateY(0) scale(1); }
+}
+@keyframes rise{
+  from{ opacity:0; transform:translateY(calc(var(--u) * 34)); }
+  to{ opacity:1; transform:translateY(0); }
+}
+@keyframes fadeUp{
+  from{ opacity:0; transform:translateY(calc(var(--u) * 18)); }
+  to{ opacity:1; transform:translateY(0); }
+}
+@keyframes marquee{
+  from{ transform:translate3d(0,0,0); }
+  to{ transform:translate3d(-50%,0,0); }
+}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation:none !important;
+    transition:none !important;
+    scroll-behavior:auto !important;
+  }
+  .marquee__track{ transform:none; }
+  .eclipse__video{ display:none !important; }
+}
+
+/* Fallback where backdrop-filter is unsupported. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))){
+  .strip{ background:linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.04)); }
+  .badge{ background:linear-gradient(180deg, #1a1322, #100b18); }
+}
+
+/* --------------------------------------------------------------------------
+   Phones
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 760px){
+  :root{
+    --u: min(100dvw / 1448, 100dvh / 1086);
+    --plate-h: calc(176dvw * 1086 / 1448);
+  }
+
+  .shell{
+    height:auto;
+    min-height:100dvh;
+  }
+
+  .nav{
+    height:auto;
+    padding:18px 18px 0;
+    gap:10px;
+  }
+  .brand__mark{ width:26px; height:26px; }
+  .brand__name{ font-size:22px; }
+
+  .nav__menu{ display:grid; margin-left:0; width:40px; height:40px; }
+  .nav__cta{
+    height:38px;
+    padding:0 15px;
+    font-size:12.5px;
+  }
+
+  .nav__links{
+    position:absolute;
+    left:12px;
+    right:12px;
+    top:calc(100% + 12px);
+    transform:none;
+    display:none;
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px;
+    height:auto;
+    padding:10px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.1);
+    background:rgba(13,10,20,.94);
+    -webkit-backdrop-filter:blur(22px) saturate(1.4);
+    backdrop-filter:blur(22px) saturate(1.4);
+    box-shadow:0 26px 60px -24px rgba(0,0,0,.9), 0 0 0 1px rgba(240,43,219,.08);
+  }
+  .nav.is-open .nav__links{ display:flex; }
+  .nav__link{
+    font-size:15px;
+    padding:13px 14px;
+    border-radius:12px;
+  }
+  .nav__link::after{ display:none; }
+  .nav__link:hover{ background:rgba(240,43,219,.12); }
+
+  .hero{
+    padding:30px 20px 0;
+  }
+
+  .badge{
+    height:40px;
+    padding:0 16px;
+    gap:9px;
+  }
+  .badge__dot{ width:6px; height:6px; }
+  .badge__text{ font-size:12.5px; }
+
+  .headline{
+    margin-top:22px;
+    font-size:clamp(38px, 12.2vw, 54px);
+    line-height:1.06;
+    letter-spacing:-.03em;
+    max-width:11ch;
+  }
+  .headline .line{ display:inline; }
+  .headline .line + .line::before{ content:" "; }
+
+  .subline{
+    margin-top:16px;
+    font-size:15px;
+    line-height:1.62;
+    letter-spacing:.02em;
+    max-width:34ch;
+  }
+
+  .actions{
+    margin-top:26px;
+  }
+  .btn{
+    height:50px;
+    padding:0 30px;
+    font-size:14.5px;
+  }
+
+  .strip{
+    width:calc(100% + 40px);
+    max-width:none;
+    margin-left:-20px;
+    margin-right:-20px;
+    height:56px;
+    margin-top:26px;
+    border-radius:0;
+    border-left:0;
+    border-right:0;
+    background:linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.015));
+    -webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    mask-image:linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12);
+  }
+  .marquee__group{ gap:34px; padding-right:34px; }
+  .marquee__icon{ width:24px; height:24px; }
+  .marquee__label{ font-size:14px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Scene: the only eclipse that exists is this image (and its video) -->
+<div class="eclipse" aria-hidden="true">
+  <div class="eclipse__frame">
+    <div class="eclipse__fallback">
+      <img class="eclipse__tile eclipse__tile--left"
+           src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b4b7e033-b082-4f09-8ec4-2fabca30c4b4.webp"
+           alt="" decoding="async" />
+      <img class="eclipse__tile"
+           src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b4b7e033-b082-4f09-8ec4-2fabca30c4b4.webp"
+           alt="" width="1448" height="1086" decoding="async" fetchpriority="high" />
+      <img class="eclipse__tile eclipse__tile--right"
+           src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/b4b7e033-b082-4f09-8ec4-2fabca30c4b4.webp"
+           alt="" decoding="async" />
+    </div>
+    <video class="eclipse__video" muted loop playsinline preload="auto" tabindex="-1"
+           src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/48106c12-33c9-4cea-9780-4a080477405e.mp4"></video>
+  </div>
+</div>
+
+<div class="shell" id="top">
+
+  <!-- Nav -->
+  <header class="nav" id="site-nav">
+    <a class="brand" href="#top" aria-label="Campus AI home">
+      <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M2.6 12.2 16 5.4l13.4 6.8L16 19 2.6 12.2Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M8.4 14.9v6.9c0 1.9 3.4 3.5 7.6 3.5s7.6-1.6 7.6-3.5v-6.9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="25.4" cy="23.4" r="2.1" fill="currentColor"/>
+      </svg>
+      <span class="brand__name">Campus AI</span>
+    </a>
+
+    <nav class="nav__links" id="primary-nav" aria-label="Primary">
+      <a class="nav__link" href="#top">Home</a>
+      <a class="nav__link" href="#features">Features</a>
+      <a class="nav__link" href="#features">Algorithms</a>
+      <a class="nav__link" href="#about">About</a>
+    </nav>
+
+    <a class="nav__cta" href="http://localhost:8501/" data-app-link>Launch Chatbot</a>
+
+    <button class="nav__menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- Hero copy -->
+  <main class="hero">
+    <div class="badge">
+      <span class="badge__dot" aria-hidden="true"></span>
+      <span class="badge__text">Intelligent Campus Assistance</span>
+    </div>
+
+    <h1 class="headline">
+      <span class="line">Your Campus. One Chat.</span>
+      <span class="line">Every Answer.</span>
+    </h1>
+
+    <p class="subline" id="about">
+      Get instant answers to campus-related questions with intelligent FAQ matching.
+      Powered by three retrieval algorithms designed to make finding university
+      information faster and easier.
+    </p>
+
+    <div class="actions">
+      <a class="btn btn--primary" href="http://localhost:8501/" data-app-link>Launch Chatbot</a>
+    </div>
+
+    <!-- Technology / capability strip -->
+    <section class="strip" id="features" aria-label="Retrieval capabilities">
+      <div class="marquee__track">
+          <div class="marquee__group">
+            <span class="marquee__item">
+              <span class="marquee__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 9h16M4 15h16M10 4 8 20M16 4l-2 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">Keyword Matching</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 19V10M12 19V5M19 19v-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">TF-IDF</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.4" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="6" r="2.4" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="2.4" stroke="currentColor" stroke-width="1.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="marquee__label">Semantic AI</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="7" y="7" width="10" height="10" rx="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 3.5v3M13.5 3.5v3M10.5 17.5v3M13.5 17.5v3M3.5 10.5h3M3.5 13.5h3M17.5 10.5h3M17.5 13.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">MiniLM</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5h9.5a2 2 0 0 1 2 2V19H6a2 2 0 0 1-2-2V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15.5 9h2.5a2 2 0 0 1 2 2v8h-4.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="8.4" cy="10.6" r="2" stroke="currentColor" stroke-width="1.5"/><path d="m10 12.2 2.2 2.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">FAQ Retrieval</span>
+            </span>
+          </div>
+          <div class="marquee__group" aria-hidden="true">
+            <span class="marquee__item">
+              <span class="marquee__icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 9h16M4 15h16M10 4 8 20M16 4l-2 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">Keyword Matching</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 19V10M12 19V5M19 19v-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">TF-IDF</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="6" cy="12" r="2.4" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="6" r="2.4" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="18" r="2.4" stroke="currentColor" stroke-width="1.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="marquee__label">Semantic AI</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="7" y="7" width="10" height="10" rx="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 3.5v3M13.5 3.5v3M10.5 17.5v3M13.5 17.5v3M3.5 10.5h3M3.5 13.5h3M17.5 10.5h3M17.5 13.5h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">MiniLM</span>
+            </span>
+            <span class="marquee__item">
+              <span class="marquee__icon">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5h9.5a2 2 0 0 1 2 2V19H6a2 2 0 0 1-2-2V5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15.5 9h2.5a2 2 0 0 1 2 2v8h-4.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="8.4" cy="10.6" r="2" stroke="currentColor" stroke-width="1.5"/><path d="m10 12.2 2.2 2.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span class="marquee__label">FAQ Retrieval</span>
+            </span>
+          </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---- Chatbot link -------------------------------------------------------
+     ?app=<url> or ?port=<n> wins; otherwise, on a local copy, the first live
+     Streamlit port; otherwise the default. Detection is skipped on any hosted
+     copy, so a public page never scans the visitor's machine.                 */
+  var DEFAULT_APP = "http://localhost:8501/";
+  var APP_PORTS = [8501, 8502, 8503];
+  var appLinks = document.querySelectorAll("[data-app-link]");
+
+  function normalizeApp(value) {
+    var url = String(value || "").trim();
+    if (!url) return "";
+    if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(url)) url = "http://" + url;
+    return url.charAt(url.length - 1) === "/" ? url : url + "/";
+  }
+
+  function setApp(url) {
+    appLinks.forEach(function (link) { link.href = url; });
+  }
+
+  function readAppParam() {
+    var params = new URLSearchParams(location.search);
+    if (params.get("app")) return normalizeApp(params.get("app"));
+    var port = (params.get("port") || "").replace(/[^0-9]/g, "");
+    return port ? normalizeApp(location.hostname + ":" + port) : "";
+  }
+
+  function isLocalPage() {
+    return location.protocol === "file:" ||
+      /^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);
+  }
+
+  function live(url) {
+    return new Promise(function (resolve) {
+      var controller = new AbortController();
+      var timer = setTimeout(function () { controller.abort(); resolve(false); }, 900);
+      fetch(url + "_stcore/health", { mode: "no-cors", cache: "no-store", signal: controller.signal })
+        .then(function () { clearTimeout(timer); resolve(true); })
+        .catch(function () { clearTimeout(timer); resolve(false); });
+    });
+  }
+
+  var override = readAppParam();
+  setApp(override || DEFAULT_APP);
+
+  if (!override && isLocalPage()) {
+    var candidates = APP_PORTS
+      .map(function (port) { return normalizeApp((location.hostname || "localhost") + ":" + port); })
+      .filter(function (url) { return url !== normalizeApp(location.origin); });
+    Promise.all(candidates.map(live)).then(function (answers) {
+      var found = candidates.filter(function (url, i) { return answers[i]; })[0];
+      if (found) setApp(found);
+    });
+  }
+
+  /* ---- Eclipse video: plays muted on loop, fades in once it is playing ---- */
+  var video = document.querySelector(".eclipse__video");
+  if (video) {
+    if (reduceMotion) {
+      video.removeAttribute("autoplay");
+      video.pause();
+      video.style.display = "none";
+    } else {
+      var started = false;
+      var start = function () {
+        if (started) return;
+        started = true;
+        var p = video.play();
+        if (p && typeof p.catch === "function") p.catch(function () {});
+      };
+      video.addEventListener("playing", function () {
+        video.classList.add("is-playing");
+      }, { once: true });
+      video.addEventListener("error", function () {
+        video.classList.remove("is-playing");
+      }, { once: true });
+      if (video.readyState >= 2) start();
+      else video.addEventListener("loadeddata", start, { once: true });
+      video.load();
+    }
+  }
+
+  /* ---- Mobile menu ---- */
+  var nav = document.getElementById("site-nav");
+  var toggle = nav ? nav.querySelector(".nav__menu") : null;
+
+  function setMenu(open) {
+    if (!nav || !toggle) return;
+    nav.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setMenu(!nav.classList.contains("is-open"));
+    });
+
+    nav.querySelectorAll(".nav__link").forEach(function (link) {
+      link.addEventListener("click", function () { setMenu(false); });
+    });
+
+    document.addEventListener("click", function (e) {
+      if (nav.classList.contains("is-open") && !nav.contains(e.target)) setMenu(false);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") setMenu(false);
+    });
+  }
+})();
+</script>
+</body>
+</html>

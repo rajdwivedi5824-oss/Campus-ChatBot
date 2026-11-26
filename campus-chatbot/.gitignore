@@ -1,0 +1,44 @@
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Streamlit / local secrets ---------------------------------------------
+.streamlit/secrets.toml
+.env
+
+# --- Vector database (regenerated from data/faqs.json) ----------------------
+vector_db/*
+!vector_db/.gitkeep
+
+# --- Generated runtime data -------------------------------------------------
+data/conversations.csv
+data/unanswered_queries.csv
+data/evaluation_results.json
+data/faqs_backup_*.json
+logs/
+
+# --- Testing / tooling ------------------------------------------------------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- OS / editor ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "TQ001",
+    "query": "My ceiling fan stopped working in the hostel, where do I register a complaint?",
+    "expected_faq_id": "FAQ001",
+    "category": "Hostel Complaints"
+  },
+  {
+    "id": "TQ002",
+    "query": "Who should I call about a leaking tap in my hostel bathroom?",
+    "expected_faq_id": "FAQ001",
+    "category": "Hostel Complaints"
+  },
+  {
+    "id": "TQ003",
+    "query": "At what time is dinner served in the hostel mess?",
+    "expected_faq_id": "FAQ003",
+    "category": "Hostel Complaints"
+  },
+  {
+    "id": "TQ004",
+    "query": "Is the hostel gate locked at night and by when must I be back?",
+    "expected_faq_id": "FAQ008",
+    "category": "Hostel Complaints"
+  },
+  {
+    "id": "TQ005",
+    "query": "How can I shift to a different room in the hostel?",
+    "expected_faq_id": "FAQ007",
+    "category": "Hostel Complaints"
+  },
+  {
+    "id": "TQ006",
+    "query": "The internet in my hostel room keeps dropping, who do I inform?",
+    "expected_faq_id": "FAQ009",
+    "category": "Hostel Complaints"
+  },
+  {
+    "id": "TQ007",
+    "query": "When does the library shut at night?",
+    "expected_faq_id": "FAQ011",
+    "category": "Library Timings"
+  },
+  {
+    "id": "TQ008",
+    "query": "What time does the library open on weekday mornings?",
+    "expected_faq_id": "FAQ012",
+    "category": "Library Timings"
+  },
+  {
+    "id": "TQ009",
+    "query": "Can I study in the library on Saturday?",
+    "expected_faq_id": "FAQ013",
+    "category": "Library Timings"
+  },
+  {
+    "id": "TQ010",
+    "query": "How many books am I allowed to take out at once?",
+    "expected_faq_id": "FAQ016",
+    "category": "Library Timings"
+  },
+  {
+    "id": "TQ011",
+    "query": "How much do I owe for returning a library book two weeks late?",
+    "expected_faq_id": "FAQ018",
+    "category": "Library Timings"
+  },
+  {
+    "id": "TQ012",
+    "query": "Can I read the online journals while I am at home?",
+    "expected_faq_id": "FAQ020",
+    "category": "Library Timings"
+  },
+  {
+    "id": "TQ013",
+    "query": "By when do I have to clear this semester's fees?",
+    "expected_faq_id": "FAQ021",
+    "category": "Fee Payments"
+  },
+  {
+    "id": "TQ014",
+    "query": "Is it possible to pay the tuition in two parts?",
+    "expected_faq_id": "FAQ023",
+    "category": "Fee Payments"
+  },
+  {
+    "id": "TQ015",
+    "query": "What extra amount is charged if I pay after the due date?",
+    "expected_faq_id": "FAQ024",
+    "category": "Fee Payments"
+  },
+  {
+    "id": "TQ016",
+    "query": "The money left my bank account but the fee portal still shows unpaid",
+    "expected_faq_id": "FAQ028",
+    "category": "Fee Payments"
+  },
+  {
+    "id": "TQ017",
+    "query": "Will I get my money back if I drop out before the semester begins?",
+    "expected_faq_id": "FAQ026",
+    "category": "Fee Payments"
+  },
+  {
+    "id": "TQ018",
+    "query": "Can I pay using UPI on the fee portal?",
+    "expected_faq_id": "FAQ022",
+    "category": "Fee Payments"
+  },
+  {
+    "id": "TQ019",
+    "query": "What do I do if my identity card is stolen?",
+    "expected_faq_id": "FAQ032",
+    "category": "Student ID Cards"
+  },
+  {
+    "id": "TQ020",
+    "query": "How much do I have to pay for a new ID after losing mine?",
+    "expected_faq_id": "FAQ033",
+    "category": "Student ID Cards"
+  },
+  {
+    "id": "TQ021",
+    "query": "My student card does not unlock the laboratory door, why?",
+    "expected_faq_id": "FAQ034",
+    "category": "Student ID Cards"
+  },
+  {
+    "id": "TQ022",
+    "query": "Is there a temporary slip I can use until my card is printed?",
+    "expected_faq_id": "FAQ035",
+    "category": "Student ID Cards"
+  },
+  {
+    "id": "TQ023",
+    "query": "Can I get the address on my student card changed?",
+    "expected_faq_id": "FAQ036",
+    "category": "Student ID Cards"
+  },
+  {
+    "id": "TQ024",
+    "query": "Do I need the identity card to take books out of the library?",
+    "expected_faq_id": "FAQ037",
+    "category": "Student ID Cards"
+  },
+  {
+    "id": "TQ025",
+    "query": "Which bus goes to the railway station and at what time?",
+    "expected_faq_id": "FAQ041",
+    "category": "Transportation"
+  },
+  {
+    "id": "TQ026",
+    "query": "How do I get a bus pass made?",
+    "expected_faq_id": "FAQ042",
+    "category": "Transportation"
+  },
+  {
+    "id": "TQ027",
+    "query": "What is the yearly charge for the college bus service?",
+    "expected_faq_id": "FAQ043",
+    "category": "Transportation"
+  },
+  {
+    "id": "TQ028",
+    "query": "The morning bus is always late, where can I complain?",
+    "expected_faq_id": "FAQ045",
+    "category": "Transportation"
+  },
+  {
+    "id": "TQ029",
+    "query": "How do I get a parking sticker for my scooter?",
+    "expected_faq_id": "FAQ049",
+    "category": "Transportation"
+  },
+  {
+    "id": "TQ030",
+    "query": "I forgot my umbrella on the bus, is there a lost and found?",
+    "expected_faq_id": "FAQ047",
+    "category": "Transportation"
+  },
+  {
+    "id": "TQ031",
+    "query": "Where do I find the dates of my semester papers?",
+    "expected_faq_id": "FAQ051",
+    "category": "Examination"
+  },
+  {
+    "id": "TQ032",
+    "query": "How can I print my admit card?",
+    "expected_faq_id": "FAQ052",
+    "category": "Examination"
+  },
+  {
+    "id": "TQ033",
+    "query": "I want my answer sheet checked again, what is the process?",
+    "expected_faq_id": "FAQ054",
+    "category": "Examination"
+  },
+  {
+    "id": "TQ034",
+    "query": "When do the backlog exams happen?",
+    "expected_faq_id": "FAQ055",
+    "category": "Examination"
+  },
+  {
+    "id": "TQ035",
+    "query": "How long after the last paper are the results announced?",
+    "expected_faq_id": "FAQ058",
+    "category": "Examination"
+  },
+  {
+    "id": "TQ036",
+    "query": "I misplaced my grade sheet, can I get another copy?",
+    "expected_faq_id": "FAQ060",
+    "category": "Examination"
+  },
+  {
+    "id": "TQ037",
+    "query": "How much class attendance do I need to be allowed to write exams?",
+    "expected_faq_id": "FAQ061",
+    "category": "Attendance"
+  },
+  {
+    "id": "TQ038",
+    "query": "Is there a way to appeal if my attendance is only 70 percent?",
+    "expected_faq_id": "FAQ062",
+    "category": "Attendance"
+  },
+  {
+    "id": "TQ039",
+    "query": "Where can I see my attendance percentage?",
+    "expected_faq_id": "FAQ063",
+    "category": "Attendance"
+  },
+  {
+    "id": "TQ040",
+    "query": "I was in hospital for a week, how do I inform the college?",
+    "expected_faq_id": "FAQ064",
+    "category": "Attendance"
+  },
+  {
+    "id": "TQ041",
+    "query": "I was present but the teacher marked me absent, how do I fix it?",
+    "expected_faq_id": "FAQ065",
+    "category": "Attendance"
+  },
+  {
+    "id": "TQ042",
+    "query": "Will I be stopped from writing exams for low attendance?",
+    "expected_faq_id": "FAQ067",
+    "category": "Attendance"
+  },
+  {
+    "id": "TQ043",
+    "query": "By what date must the scholarship form be submitted?",
+    "expected_faq_id": "FAQ071",
+    "category": "Scholarships"
+  },
+  {
+    "id": "TQ044",
+    "query": "What CGPA is needed for the merit award?",
+    "expected_faq_id": "FAQ072",
+    "category": "Scholarships"
+  },
+  {
+    "id": "TQ045",
+    "query": "Which papers do I attach with the scholarship application?",
+    "expected_faq_id": "FAQ073",
+    "category": "Scholarships"
+  },
+  {
+    "id": "TQ046",
+    "query": "How much fee concession does the topper scholarship give?",
+    "expected_faq_id": "FAQ074",
+    "category": "Scholarships"
+  },
+  {
+    "id": "TQ047",
+    "query": "Is there help for students whose family cannot afford the fees?",
+    "expected_faq_id": "FAQ075",
+    "category": "Scholarships"
+  },
+  {
+    "id": "TQ048",
+    "query": "How do I check if my scholarship was sanctioned?",
+    "expected_faq_id": "FAQ078",
+    "category": "Scholarships"
+  },
+  {
+    "id": "TQ049",
+    "query": "How do I sign up for subjects for the new term?",
+    "expected_faq_id": "FAQ081",
+    "category": "Academic Information"
+  },
+  {
+    "id": "TQ050",
+    "query": "How long do I have to drop an elective?",
+    "expected_faq_id": "FAQ082",
+    "category": "Academic Information"
+  },
+  {
+    "id": "TQ051",
+    "query": "Where is the course outline for my subject available?",
+    "expected_faq_id": "FAQ083",
+    "category": "Academic Information"
+  },
+  {
+    "id": "TQ052",
+    "query": "How many credits are needed to finish my degree?",
+    "expected_faq_id": "FAQ084",
+    "category": "Academic Information"
+  },
+  {
+    "id": "TQ053",
+    "query": "How is the overall grade average computed?",
+    "expected_faq_id": "FAQ085",
+    "category": "Academic Information"
+  },
+  {
+    "id": "TQ054",
+    "query": "Can I move to another branch in the second year?",
+    "expected_faq_id": "FAQ087",
+    "category": "Academic Information"
+  },
+  {
+    "id": "TQ055",
+    "query": "How do I get a letter that proves I am enrolled here?",
+    "expected_faq_id": "FAQ091",
+    "category": "Administrative Services"
+  },
+  {
+    "id": "TQ056",
+    "query": "What do I need for a leaving certificate?",
+    "expected_faq_id": "FAQ092",
+    "category": "Administrative Services"
+  },
+  {
+    "id": "TQ057",
+    "query": "Where can I get a migration document for another university?",
+    "expected_faq_id": "FAQ093",
+    "category": "Administrative Services"
+  },
+  {
+    "id": "TQ058",
+    "query": "I need college permission for an internship, how do I get it?",
+    "expected_faq_id": "FAQ095",
+    "category": "Administrative Services"
+  },
+  {
+    "id": "TQ059",
+    "query": "I cannot log in to the student website, how do I reset my password?",
+    "expected_faq_id": "FAQ098",
+    "category": "Administrative Services"
+  },
+  {
+    "id": "TQ060",
+    "query": "My birth date is wrong in the college records, how do I correct it?",
+    "expected_faq_id": "FAQ100",
+    "category": "Administrative Services"
+  }
+]

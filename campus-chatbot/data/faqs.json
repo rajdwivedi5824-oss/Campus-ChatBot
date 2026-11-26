@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "FAQ001",
+    "category": "Hostel Complaints",
+    "question": "How do I report a broken fan or light in my hostel room?",
+    "answer": "Raise a maintenance request at the hostel office or through the hostel complaint register and mention your block, room number and the exact fault. Routine electrical repairs are usually completed within 48 hours; urgent safety issues such as sparking sockets are attended to the same day.",
+    "keywords": [
+      "hostel",
+      "repair",
+      "maintenance",
+      "fan",
+      "light",
+      "electrical",
+      "complaint"
+    ],
+    "paraphrases": [
+      "My room fan is not working, where do I complain?",
+      "How can I get an electrician to fix my hostel room light?"
+    ]
+  },
+  {
+    "id": "FAQ002",
+    "category": "Hostel Complaints",
+    "question": "How can I contact the hostel warden?",
+    "answer": "Each hostel block displays the warden's name, office room and phone number on the notice board near the main entrance, and the same list is published on the hostel section of the student portal. Wardens hold open office hours on weekdays between 4 PM and 6 PM.",
+    "keywords": [
+      "warden",
+      "hostel",
+      "contact",
+      "office",
+      "phone"
+    ],
+    "paraphrases": [
+      "Who is in charge of my hostel and how do I reach them?",
+      "I need the hostel superintendent's phone number."
+    ]
+  },
+  {
+    "id": "FAQ003",
+    "category": "Hostel Complaints",
+    "question": "What are the hostel mess timings?",
+    "answer": "The sample hostel mess serves breakfast from 7:30 to 9:30 AM, lunch from 12:30 to 2:30 PM, snacks from 4:30 to 5:30 PM and dinner from 7:30 to 9:30 PM. Timings are extended by 30 minutes during examination weeks.",
+    "keywords": [
+      "mess",
+      "timings",
+      "breakfast",
+      "lunch",
+      "dinner",
+      "hostel"
+    ],
+    "paraphrases": [
+      "At what time is dinner served in the hostel?",
+      "When does the hostel mess open for breakfast?"
+    ]
+  },
+  {
+    "id": "FAQ004",
+    "category": "Hostel Complaints",
+    "question": "How do I complain about poor quality mess food?",
+    "answer": "Write your complaint in the mess complaint book kept at the dining hall counter, or submit it to the hostel mess committee, which meets every Friday. Hygiene issues are inspected within 24 hours by the mess supervisor.",
+    "keywords": [
+      "mess",
+      "food",
+      "quality",
+      "hygiene",
+      "complaint"
+    ],
+    "paraphrases": [
+      "The food in the hostel mess is not good, whom should I tell?",
+      "Where can I report unhygienic food in the dining hall?"
+    ]
+  },
+  {
+    "id": "FAQ005",
+    "category": "Hostel Complaints",
+    "question": "Can my parents visit me in the hostel?",
+    "answer": "Parents and guardians may visit between 9 AM and 7 PM after signing the visitor register at the hostel gate; overnight stays require prior written permission from the warden. Other visitors are allowed only in the common visitors' lounge.",
+    "keywords": [
+      "visitor",
+      "parents",
+      "hostel",
+      "permission",
+      "gate"
+    ],
+    "paraphrases": [
+      "Are guests allowed inside the hostel rooms?",
+      "What is the visiting rule for hostel residents?"
+    ]
+  },
+  {
+    "id": "FAQ006",
+    "category": "Hostel Complaints",
+    "question": "Is there a laundry service in the hostel?",
+    "answer": "The sample hostel provides a coin-operated laundry room in each block plus an optional paid pickup service twice a week. Collection and delivery slots are posted on the block notice board.",
+    "keywords": [
+      "laundry",
+      "washing",
+      "hostel",
+      "service"
+    ],
+    "paraphrases": [
+      "Where can I wash my clothes in the hostel?",
+      "Does the hostel have a washing machine facility?"
+    ]
+  },
+  {
+    "id": "FAQ007",
+    "category": "Hostel Complaints",
+    "question": "How do I request a change of hostel room?",
+    "answer": "Submit a room change request form to the hostel office stating the reason, and the warden approves it subject to vacancy in the requested block. Requests are processed at the start of each month.",
+    "keywords": [
+      "room",
+      "change",
+      "transfer",
+      "hostel",
+      "allotment"
+    ],
+    "paraphrases": [
+      "I want to shift to another room in the hostel, what is the procedure?",
+      "Can I swap my hostel room with a friend?"
+    ]
+  },
+  {
+    "id": "FAQ008",
+    "category": "Hostel Complaints",
+    "question": "What is the hostel entry curfew time?",
+    "answer": "Hostel gates close at 10:30 PM on weekdays and 11 PM on weekends in this sample policy. Late entry requires an entry in the night register with the security guard and a valid reason.",
+    "keywords": [
+      "curfew",
+      "gate",
+      "timing",
+      "late",
+      "entry",
+      "hostel"
+    ],
+    "paraphrases": [
+      "By what time must I be back in the hostel at night?",
+      "What happens if I return to the hostel after gate closing?"
+    ]
+  },
+  {
+    "id": "FAQ009",
+    "category": "Hostel Complaints",
+    "question": "The hostel Wi-Fi is very slow. How do I raise a network complaint?",
+    "answer": "Log a ticket with the campus IT helpdesk and include your hostel block, room number and the device MAC address. Network engineers typically inspect hostel access points within two working days.",
+    "keywords": [
+      "wifi",
+      "internet",
+      "network",
+      "slow",
+      "hostel",
+      "it"
+    ],
+    "paraphrases": [
+      "Internet in my hostel room keeps disconnecting, who fixes it?",
+      "How can I report a Wi-Fi problem in the hostel?"
+    ]
+  },
+  {
+    "id": "FAQ010",
+    "category": "Hostel Complaints",
+    "question": "I lost my hostel room key. How do I get a duplicate?",
+    "answer": "Report the loss to the hostel caretaker immediately and collect a duplicate key from the hostel office after paying the sample replacement charge of INR 200. Lost keys must be reported so that the lock can be changed if required.",
+    "keywords": [
+      "key",
+      "lost",
+      "duplicate",
+      "hostel",
+      "replacement"
+    ],
+    "paraphrases": [
+      "My room key is missing, what should I do?",
+      "Where do I get a spare hostel key made?"
+    ]
+  },
+  {
+    "id": "FAQ011",
+    "category": "Library Timings",
+    "question": "What are the library closing hours?",
+    "answer": "The sample central library closes at 10 PM on all working days. The reading hall remains open until 11 PM during the end-semester examination period.",
+    "keywords": [
+      "library",
+      "closing",
+      "hours",
+      "timing",
+      "night"
+    ],
+    "paraphrases": [
+      "When does the library shut?",
+      "Till what time is the library open at night?"
+    ]
+  },
+  {
+    "id": "FAQ012",
+    "category": "Library Timings",
+    "question": "When does the library open in the morning?",
+    "answer": "The central library opens at 8 AM from Monday to Friday and at 9 AM on Saturdays. It stays closed on Sundays and gazetted holidays.",
+    "keywords": [
+      "library",
+      "opening",
+      "morning",
+      "hours",
+      "timing"
+    ],
+    "paraphrases": [
+      "What time can I enter the library in the morning?",
+      "Is the library open before 9 AM?"
+    ]
+  },
+  {
+    "id": "FAQ013",
+    "category": "Library Timings",
+    "question": "Is the library open on weekends?",
+    "answer": "In this sample schedule the library is open on Saturdays from 9 AM to 5 PM and closed on Sundays. Online journals and e-books remain accessible every day through the library portal.",
+    "keywords": [
+      "library",
+      "weekend",
+      "saturday",
+      "sunday",
+      "open"
+    ],
+    "paraphrases": [
+      "Can I study in the library on Saturday?",
+      "Are libraries functional on Sundays?"
+    ]
+  },
+  {
+    "id": "FAQ014",
+    "category": "Library Timings",
+    "question": "Are library hours extended during examinations?",
+    "answer": "Yes. During the two weeks before end-semester examinations the reading hall extends to 11 PM and a silent study floor opens at 6 AM. The revised schedule is announced on the library notice board.",
+    "keywords": [
+      "library",
+      "exam",
+      "extended",
+      "hours",
+      "late"
+    ],
+    "paraphrases": [
+      "Does the library stay open longer during exam weeks?",
+      "Can I study in the library after 10 PM before exams?"
+    ]
+  },
+  {
+    "id": "FAQ015",
+    "category": "Library Timings",
+    "question": "Is the library closed on public holidays?",
+    "answer": "The library is closed on gazetted public holidays listed in the academic calendar. A complete holiday list is displayed at the library entrance and on the university website each semester.",
+    "keywords": [
+      "library",
+      "holiday",
+      "closed",
+      "calendar"
+    ],
+    "paraphrases": [
+      "Will the library remain shut on a national holiday?",
+      "Where can I check library holiday closures?"
+    ]
+  },
+  {
+    "id": "FAQ016",
+    "category": "Library Timings",
+    "question": "How many books can I borrow at a time and for how long?",
+    "answer": "Undergraduate students may borrow up to three books for 14 days, while postgraduate students may borrow five books for 21 days in this sample policy. Reference books and journals are for in-library use only.",
+    "keywords": [
+      "borrow",
+      "books",
+      "limit",
+      "loan",
+      "period",
+      "library"
+    ],
+    "paraphrases": [
+      "What is the maximum number of books I can take home from the library?",
+      "For how many days can I keep a library book?"
+    ]
+  },
+  {
+    "id": "FAQ017",
+    "category": "Library Timings",
+    "question": "Can I renew borrowed library books online?",
+    "answer": "Yes. Log in to the library portal with your student credentials and use the 'Renew' option before the due date; each book can be renewed twice if no other student has reserved it.",
+    "keywords": [
+      "renew",
+      "book",
+      "online",
+      "library",
+      "due"
+    ],
+    "paraphrases": [
+      "How do I extend the loan period of a book I already borrowed?",
+      "Can library books be reissued from the website?"
+    ]
+  },
+  {
+    "id": "FAQ018",
+    "category": "Library Timings",
+    "question": "What is the fine for returning a book late?",
+    "answer": "The sample overdue fine is INR 5 per day per book, capped at the book's replacement cost. Fines are paid at the library counter and block further borrowing until cleared.",
+    "keywords": [
+      "fine",
+      "late",
+      "overdue",
+      "return",
+      "book",
+      "penalty"
+    ],
+    "paraphrases": [
+      "How much do I pay if my library book is returned after the due date?",
+      "Is there a penalty for overdue library books?"
+    ]
+  },
+  {
+    "id": "FAQ019",
+    "category": "Library Timings",
+    "question": "How do I book a group discussion room in the library?",
+    "answer": "Group discussion rooms are booked at the library circulation desk or through the library portal, for a maximum of two hours per group per day. Bookings open 48 hours in advance and require at least three student IDs.",
+    "keywords": [
+      "library",
+      "room",
+      "booking",
+      "group",
+      "discussion",
+      "study"
+    ],
+    "paraphrases": [
+      "Can I reserve a study room for my project team?",
+      "Where do I book a group study space in the library?"
+    ]
+  },
+  {
+    "id": "FAQ020",
+    "category": "Library Timings",
+    "question": "Can I access digital journals from outside the campus?",
+    "answer": "Yes. Remote access to subscribed e-journals and e-books is available 24/7 through the library portal using your student login; off-campus access may require the institute VPN.",
+    "keywords": [
+      "digital",
+      "journal",
+      "remote",
+      "access",
+      "ebook",
+      "vpn",
+      "library"
+    ],
+    "paraphrases": [
+      "How can I read online journals from home?",
+      "Do I need a VPN to use the digital library off campus?"
+    ]
+  },
+  {
+    "id": "FAQ021",
+    "category": "Fee Payments",
+    "question": "When is the semester fee payment deadline?",
+    "answer": "In this sample academic calendar, semester fees are due by the 10th of the month in which the semester begins. Exact dates are published in the fee circular on the student portal each term.",
+    "keywords": [
+      "fee",
+      "deadline",
+      "semester",
+      "payment",
+      "due",
+      "date"
+    ],
+    "paraphrases": [
+      "By which date must I pay my semester fees?",
+      "What is the last date for paying college fees this term?"
+    ]
+  },
+  {
+    "id": "FAQ022",
+    "category": "Fee Payments",
+    "question": "How do I pay my fees online?",
+    "answer": "Log in to the student portal, open the Fee Payment section and choose the net-banking, UPI or card option on the payment gateway. A receipt is generated immediately and also emailed to your registered address.",
+    "keywords": [
+      "fee",
+      "online",
+      "payment",
+      "portal",
+      "upi",
+      "gateway"
+    ],
+    "paraphrases": [
+      "What is the process for paying fees through the internet?",
+      "Can I pay my college fees using UPI?"
+    ]
+  },
+  {
+    "id": "FAQ023",
+    "category": "Fee Payments",
+    "question": "Can I pay my tuition fees in installments?",
+    "answer": "Sample policy permits two installments per semester: 60 percent before the semester begins and the remaining 40 percent before the mid-semester examination. An installment request must be approved by the accounts office.",
+    "keywords": [
+      "installment",
+      "fee",
+      "tuition",
+      "payment",
+      "split"
+    ],
+    "paraphrases": [
+      "Is it possible to pay the fees in two parts?",
+      "Can I postpone half of my tuition payment?"
+    ]
+  },
+  {
+    "id": "FAQ024",
+    "category": "Fee Payments",
+    "question": "What is the late fee for delayed payment?",
+    "answer": "A sample late fee of INR 500 per month is charged after the due date, and a further INR 1,000 applies if payment is delayed beyond 30 days. Students with pending dues may be barred from examinations.",
+    "keywords": [
+      "late",
+      "fee",
+      "penalty",
+      "delay",
+      "fine",
+      "payment"
+    ],
+    "paraphrases": [
+      "How much extra do I pay if my fees are late?",
+      "Is there a fine for not paying fees on time?"
+    ]
+  },
+  {
+    "id": "FAQ025",
+    "category": "Fee Payments",
+    "question": "How do I download my fee receipt?",
+    "answer": "Open the student portal, go to Fee Payment, then Payment History, and download the PDF receipt for any completed transaction. Receipts older than the current academic year can be requested from the accounts office.",
+    "keywords": [
+      "receipt",
+      "fee",
+      "download",
+      "payment",
+      "pdf",
+      "history"
+    ],
+    "paraphrases": [
+      "Where can I get proof that I paid my fees?",
+      "Can I print my fee payment receipt from the portal?"
+    ]
+  },
+  {
+    "id": "FAQ026",
+    "category": "Fee Payments",
+    "question": "Can I get a refund if I withdraw from the course?",
+    "answer": "In this sample refund policy, full fees are refunded if withdrawal is requested before the semester begins, 50 percent within the first two weeks, and no refund after that. Approved refunds are credited to the original payment source within 30 days.",
+    "keywords": [
+      "refund",
+      "withdrawal",
+      "fee",
+      "cancel",
+      "money"
+    ],
+    "paraphrases": [
+      "Will my fees be returned if I leave the program?",
+      "What is the refund rule after dropping out of a semester?"
+    ]
+  },
+  {
+    "id": "FAQ027",
+    "category": "Fee Payments",
+    "question": "My scholarship amount has not been adjusted against my fees. What should I do?",
+    "answer": "Submit the scholarship sanction letter to the accounts office so the amount can be adjusted against your fee ledger. Adjustments are usually reflected within five working days, and any excess is refunded.",
+    "keywords": [
+      "scholarship",
+      "adjustment",
+      "fee",
+      "sanction",
+      "ledger"
+    ],
+    "paraphrases": [
+      "How do I use my scholarship to reduce the fee I owe?",
+      "Why is my scholarship not showing in my fee account?"
+    ]
+  },
+  {
+    "id": "FAQ028",
+    "category": "Fee Payments",
+    "question": "My payment failed but the money was debited. What happens now?",
+    "answer": "Wait 24 to 48 hours for the gateway to auto-reverse failed transactions, then check Payment History in the portal. If the amount is still not reversed, raise a ticket with the accounts office including the transaction reference number and bank statement.",
+    "keywords": [
+      "payment",
+      "failed",
+      "debited",
+      "refund",
+      "transaction",
+      "gateway"
+    ],
+    "paraphrases": [
+      "Fees were deducted from my bank but the portal shows unpaid, what do I do?",
+      "How do I get my money back after a failed fee payment?"
+    ]
+  },
+  {
+    "id": "FAQ029",
+    "category": "Fee Payments",
+    "question": "How much is the tuition fee per semester?",
+    "answer": "For demonstration purposes the sample tuition fee is INR 45,000 per semester for undergraduate programs and INR 60,000 for postgraduate programs, excluding hostel and examination charges. Actual fees are always stated in your official fee circular.",
+    "keywords": [
+      "tuition",
+      "fee",
+      "amount",
+      "semester",
+      "cost",
+      "how much"
+    ],
+    "paraphrases": [
+      "What is the college fee for one semester?",
+      "How much does an undergraduate semester cost?"
+    ]
+  },
+  {
+    "id": "FAQ030",
+    "category": "Fee Payments",
+    "question": "Is the hostel fee included in the tuition fee?",
+    "answer": "No. Hostel and mess charges are billed separately through the hostel office in this sample structure, while tuition and examination fees are handled by the accounts office.",
+    "keywords": [
+      "hostel",
+      "fee",
+      "tuition",
+      "included",
+      "separate",
+      "mess"
+    ],
+    "paraphrases": [
+      "Do I need to pay extra for hostel accommodation?",
+      "Does the semester fee cover lodging and food?"
+    ]
+  },
+  {
+    "id": "FAQ031",
+    "category": "Student ID Cards",
+    "question": "How do I get my student ID card for the first time?",
+    "answer": "New students submit a passport photo and admission confirmation at the ID card office during orientation week, and the card is issued within three working days. The first card is issued free of charge.",
+    "keywords": [
+      "id",
+      "card",
+      "new",
+      "issue",
+      "first",
+      "student"
+    ],
+    "paraphrases": [
+      "When will I receive my college identity card as a fresher?",
+      "What is the procedure to obtain a student ID?"
+    ]
+  },
+  {
+    "id": "FAQ032",
+    "category": "Student ID Cards",
+    "question": "I lost my student ID card. How do I get a replacement?",
+    "answer": "File a lost-card report at the ID card office or on the student portal, then apply for a duplicate with a photo and the applicable fee. A replacement card is normally printed within two working days after approval.",
+    "keywords": [
+      "id",
+      "card",
+      "lost",
+      "replacement",
+      "duplicate",
+      "apply"
+    ],
+    "paraphrases": [
+      "What should I do if my identity card is missing?",
+      "How can I apply for a new ID after losing it?"
+    ]
+  },
+  {
+    "id": "FAQ033",
+    "category": "Student ID Cards",
+    "question": "How much does a duplicate ID card cost?",
+    "answer": "The sample charge for a duplicate student ID card is INR 300, payable online through the portal or at the accounts counter. The first replacement after a documented theft with a police complaint is free.",
+    "keywords": [
+      "id",
+      "card",
+      "duplicate",
+      "cost",
+      "fee",
+      "charge"
+    ],
+    "paraphrases": [
+      "What is the price of a second student ID card?",
+      "Do I have to pay for a replacement identity card?"
+    ]
+  },
+  {
+    "id": "FAQ034",
+    "category": "Student ID Cards",
+    "question": "My ID card is not opening the library or lab door. What should I do?",
+    "answer": "The card's access chip may need re-encoding; take it to the ID card office with your roll number for a free re-scan. If the chip is physically damaged, a paid replacement is required.",
+    "keywords": [
+      "id",
+      "card",
+      "not working",
+      "access",
+      "door",
+      "chip",
+      "lock"
+    ],
+    "paraphrases": [
+      "Why is my ID card not scanning at the laboratory entrance?",
+      "My card does not unlock the library gate, how do I fix it?"
+    ]
+  },
+  {
+    "id": "FAQ035",
+    "category": "Student ID Cards",
+    "question": "Can I get a temporary ID card while mine is being printed?",
+    "answer": "Yes. The ID card office issues a paper temporary slip valid for up to 15 days, which is accepted for examinations and library entry in this sample policy. A government photo ID must be shown to collect it.",
+    "keywords": [
+      "temporary",
+      "id",
+      "slip",
+      "card",
+      "interim"
+    ],
+    "paraphrases": [
+      "What proof do I use until my new identity card arrives?",
+      "Is there a provisional ID card facility?"
+    ]
+  },
+  {
+    "id": "FAQ036",
+    "category": "Student ID Cards",
+    "question": "How do I update my name or address on my student ID card?",
+    "answer": "Submit a written correction request supported by a legal name-change document or address proof to the registrar's office, and the corrected card is printed after the record is updated. A sample reprint fee of INR 300 applies.",
+    "keywords": [
+      "id",
+      "card",
+      "update",
+      "name",
+      "address",
+      "correction",
+      "details"
+    ],
+    "paraphrases": [
+      "Can I change the address printed on my college ID?",
+      "My name is spelled wrong on my ID card, how do I correct it?"
+    ]
+  },
+  {
+    "id": "FAQ037",
+    "category": "Student ID Cards",
+    "question": "Do I need my ID card to borrow library books?",
+    "answer": "Yes. Every book issue is recorded against your student ID card, and the card must be presented at the circulation desk. Borrowing is not possible with a temporary slip in this sample policy.",
+    "keywords": [
+      "id",
+      "card",
+      "library",
+      "borrow",
+      "books",
+      "required"
+    ],
+    "paraphrases": [
+      "Is the identity card necessary for taking books from the library?",
+      "Can I issue library books without my student card?"
+    ]
+  },
+  {
+    "id": "FAQ038",
+    "category": "Student ID Cards",
+    "question": "How long is my student ID card valid?",
+    "answer": "Cards are valid until the end of your registered program, with an annual validity sticker applied at the start of each academic year. Graduating students surrender the card at the time of receiving their degree documents.",
+    "keywords": [
+      "id",
+      "card",
+      "validity",
+      "expire",
+      "graduation"
+    ],
+    "paraphrases": [
+      "Does the identity card expire before I finish my degree?",
+      "When do I have to return my student ID?"
+    ]
+  },
+  {
+    "id": "FAQ039",
+    "category": "Student ID Cards",
+    "question": "What photo specifications are needed for the ID card?",
+    "answer": "Submit a recent colour passport photograph with a plain light background, taken within the last six months, in JPEG format if uploading through the portal. Selfies, filters and group photos are not accepted.",
+    "keywords": [
+      "id",
+      "photo",
+      "specification",
+      "passport",
+      "upload"
+    ],
+    "paraphrases": [
+      "What kind of photograph should I give for my college identity card?",
+      "Can I use a mobile selfie for the ID card photo?"
+    ]
+  },
+  {
+    "id": "FAQ040",
+    "category": "Student ID Cards",
+    "question": "My ID card is cracked and the printed details are fading. Can it be replaced?",
+    "answer": "Damaged cards are replaced at the ID card office after the old card is surrendered, with the sample duplicate fee of INR 300. Bring the damaged card so the office can verify that the damage is not deliberate.",
+    "keywords": [
+      "id",
+      "card",
+      "damaged",
+      "broken",
+      "replace",
+      "fading"
+    ],
+    "paraphrases": [
+      "The details on my student card have rubbed off, what now?",
+      "Can a physically broken ID card be exchanged?"
+    ]
+  },
+  {
+    "id": "FAQ041",
+    "category": "Transportation",
+    "question": "Where can I find the university bus routes and timings?",
+    "answer": "The transport office publishes route maps, stop-wise timings and vehicle numbers on the university website and on the notice board outside the administrative block. Schedules are revised at the start of each semester.",
+    "keywords": [
+      "bus",
+      "route",
+      "schedule",
+      "timing",
+      "transport",
+      "stop"
+    ],
+    "paraphrases": [
+      "How do I check which bus goes to my area and when?",
+      "Where is the college bus timetable displayed?"
+    ]
+  },
+  {
+    "id": "FAQ042",
+    "category": "Transportation",
+    "question": "How do I apply for a bus pass?",
+    "answer": "Fill the bus pass form at the transport office, attach your student ID copy and a passport photo, and pay the route-wise fee. Passes are issued within two working days and are valid for one semester.",
+    "keywords": [
+      "bus",
+      "pass",
+      "apply",
+      "form",
+      "transport",
+      "fee"
+    ],
+    "paraphrases": [
+      "What is the procedure to get a college bus card?",
+      "Where do I register for the university shuttle?"
+    ]
+  },
+  {
+    "id": "FAQ043",
+    "category": "Transportation",
+    "question": "How much is the annual bus fee?",
+    "answer": "For demonstration, the sample bus fee ranges from INR 8,000 to INR 15,000 per academic year depending on the distance of your route, payable in full or in two installments. The exact amount is listed in the transport fee chart.",
+    "keywords": [
+      "bus",
+      "fee",
+      "cost",
+      "transport",
+      "annual",
+      "amount"
+    ],
+    "paraphrases": [
+      "What does the college bus service charge per year?",
+      "How much do I pay for transport each semester?"
+    ]
+  },
+  {
+    "id": "FAQ044",
+    "category": "Transportation",
+    "question": "What are the main bus pickup points?",
+    "answer": "Buses stop at the city railway station, central bus stand, three residential colonies and the main campus gate in this sample network. A detailed stop list for each route is available at the transport office.",
+    "keywords": [
+      "bus",
+      "pickup",
+      "stop",
+      "point",
+      "route",
+      "location"
+    ],
+    "paraphrases": [
+      "From where does the college bus start in the city?",
+      "Which stops does the university shuttle cover?"
+    ]
+  },
+  {
+    "id": "FAQ045",
+    "category": "Transportation",
+    "question": "The bus arrives very late every morning. How do I complain?",
+    "answer": "Record the route number, date and scheduled versus actual time, then submit the complaint to the transport office or the transport coordinator's email. Persistent delays are reviewed in the monthly transport committee meeting.",
+    "keywords": [
+      "bus",
+      "late",
+      "delay",
+      "complaint",
+      "transport",
+      "punctual"
+    ],
+    "paraphrases": [
+      "My morning bus is always delayed, whom do I tell?",
+      "How can I report irregular college bus timing?"
+    ]
+  },
+  {
+    "id": "FAQ046",
+    "category": "Transportation",
+    "question": "Is there a shuttle between the north and south campuses?",
+    "answer": "Yes, a free inter-campus shuttle runs every 30 minutes from 8 AM to 6 PM on working days in this sample schedule, departing from the library circle on each campus. Seating is first come, first served.",
+    "keywords": [
+      "shuttle",
+      "campus",
+      "between",
+      "inter",
+      "transport",
+      "free"
+    ],
+    "paraphrases": [
+      "How can I travel from one campus to the other?",
+      "Does a bus connect the two university campuses?"
+    ]
+  },
+  {
+    "id": "FAQ047",
+    "category": "Transportation",
+    "question": "I left my bag in the university bus. Where can I find it?",
+    "answer": "Contact the transport office with the route number, boarding time and a description of the item; lost property is held at the transport depot for 30 days. Bring your student ID to claim it.",
+    "keywords": [
+      "bus",
+      "lost",
+      "item",
+      "left",
+      "bag",
+      "property"
+    ],
+    "paraphrases": [
+      "How do I recover something I forgot on the college bus?",
+      "Is there a lost and found for bus belongings?"
+    ]
+  },
+  {
+    "id": "FAQ048",
+    "category": "Transportation",
+    "question": "Do buses run on holidays and during vacations?",
+    "answer": "On public holidays only the two main city routes operate, at reduced frequency, and bus service is suspended during semester breaks in this sample policy. Holiday notices are posted on the transport portal.",
+    "keywords": [
+      "bus",
+      "holiday",
+      "vacation",
+      "service",
+      "schedule",
+      "break"
+    ],
+    "paraphrases": [
+      "Is the college bus available during semester vacation?",
+      "Do university buses operate on public holidays?"
+    ]
+  },
+  {
+    "id": "FAQ049",
+    "category": "Transportation",
+    "question": "How do I get a two-wheeler parking permit on campus?",
+    "answer": "Apply at the security office with your vehicle registration certificate, driving licence and student ID, and collect the parking sticker after paying the sample annual fee of INR 600. Parking is permitted only in designated bays.",
+    "keywords": [
+      "parking",
+      "permit",
+      "vehicle",
+      "bike",
+      "sticker",
+      "security"
+    ],
+    "paraphrases": [
+      "Can I bring my scooter to college and where do I park it?",
+      "What is the process to register a motorbike for campus parking?"
+    ]
+  },
+  {
+    "id": "FAQ050",
+    "category": "Transportation",
+    "question": "How can I request a new bus stop near my locality?",
+    "answer": "Submit a request signed by at least ten students from the same area to the transport office, which evaluates distance, road access and vehicle capacity. Approved stops are added at the next semester schedule revision.",
+    "keywords": [
+      "bus",
+      "stop",
+      "new",
+      "request",
+      "route",
+      "locality"
+    ],
+    "paraphrases": [
+      "Can a bus stop be added close to my home?",
+      "Whom do I ask to extend a bus route to my neighbourhood?"
+    ]
+  },
+  {
+    "id": "FAQ051",
+    "category": "Examination",
+    "question": "Where is the examination timetable published?",
+    "answer": "The examination branch publishes the semester timetable on the university website and the student portal at least three weeks before the first paper. A printed copy is also displayed outside the examination hall.",
+    "keywords": [
+      "exam",
+      "timetable",
+      "schedule",
+      "datesheet",
+      "published"
+    ],
+    "paraphrases": [
+      "How do I find out when my exams are?",
+      "Where can I download the semester exam schedule?"
+    ]
+  },
+  {
+    "id": "FAQ052",
+    "category": "Examination",
+    "question": "How do I download my hall ticket?",
+    "answer": "Log in to the student portal and open the Examination section once the admit card is released, usually ten days before exams; download and print it. Hall tickets are issued only to students with cleared fees and sufficient attendance.",
+    "keywords": [
+      "hall ticket",
+      "admit card",
+      "download",
+      "exam",
+      "portal"
+    ],
+    "paraphrases": [
+      "Where can I get my exam entry pass?",
+      "How do I print my admit card for the semester exams?"
+    ]
+  },
+  {
+    "id": "FAQ053",
+    "category": "Examination",
+    "question": "What is the last date to submit the examination form?",
+    "answer": "The sample deadline is the 20th of the month preceding the examination, with a late window of seven days and an additional fee. Exact dates are announced in the examination circular each semester.",
+    "keywords": [
+      "exam",
+      "form",
+      "deadline",
+      "submission",
+      "last date",
+      "late"
+    ],
+    "paraphrases": [
+      "By when must I fill the exam application?",
+      "Can I still register for exams after the deadline?"
+    ]
+  },
+  {
+    "id": "FAQ054",
+    "category": "Examination",
+    "question": "How do I apply for revaluation of an answer script?",
+    "answer": "Apply through the examination portal within 15 days of result publication, select the subjects and pay the sample fee of INR 500 per paper. Revaluation results are declared within four weeks.",
+    "keywords": [
+      "revaluation",
+      "rechecking",
+      "answer",
+      "script",
+      "marks",
+      "apply"
+    ],
+    "paraphrases": [
+      "Can I get my exam paper checked again?",
+      "What is the process to challenge my marks?"
+    ]
+  },
+  {
+    "id": "FAQ055",
+    "category": "Examination",
+    "question": "When are supplementary examinations held?",
+    "answer": "Supplementary examinations for failed papers are conducted in the month following result declaration, in this sample calendar. Students must register through the examination portal and pay the per-paper fee.",
+    "keywords": [
+      "supplementary",
+      "backlog",
+      "exam",
+      "failed",
+      "reappear"
+    ],
+    "paraphrases": [
+      "When can I retake a subject I failed?",
+      "What is the schedule for backlog exams?"
+    ]
+  },
+  {
+    "id": "FAQ056",
+    "category": "Examination",
+    "question": "How do I know which examination hall my paper is in?",
+    "answer": "Your hall ticket lists the examination centre, block and seat number, and seating charts are displayed at each block entrance on the exam day. Report at least 30 minutes before the paper begins.",
+    "keywords": [
+      "exam",
+      "hall",
+      "room",
+      "centre",
+      "seat",
+      "venue"
+    ],
+    "paraphrases": [
+      "Where do I sit for my exam?",
+      "How can I find my exam room number?"
+    ]
+  },
+  {
+    "id": "FAQ057",
+    "category": "Examination",
+    "question": "What are the penalties for malpractice during an examination?",
+    "answer": "In this sample policy, possession of unauthorised material or communication devices leads to cancellation of the paper and a disciplinary committee hearing. Repeated offences can result in debarment from examinations.",
+    "keywords": [
+      "malpractice",
+      "cheating",
+      "unfair",
+      "penalty",
+      "exam",
+      "discipline"
+    ],
+    "paraphrases": [
+      "What happens if someone is caught cheating in an exam?",
+      "Are mobile phones allowed inside the exam hall?"
+    ]
+  },
+  {
+    "id": "FAQ058",
+    "category": "Examination",
+    "question": "When will the semester results be declared?",
+    "answer": "Results are typically declared within 45 days of the last paper and are published on the student portal; an SMS alert is sent to registered numbers. Revaluation and supplementary schedules follow the result announcement.",
+    "keywords": [
+      "result",
+      "declare",
+      "semester",
+      "marks",
+      "date",
+      "announcement"
+    ],
+    "paraphrases": [
+      "How long after exams do results come out?",
+      "Where can I check my semester exam results?"
+    ]
+  },
+  {
+    "id": "FAQ059",
+    "category": "Examination",
+    "question": "Where is the practical examination schedule announced?",
+    "answer": "Practical and viva schedules are announced by individual departments on their notice boards and department websites about two weeks before the exams. Lab batch allotment is displayed with the schedule.",
+    "keywords": [
+      "practical",
+      "exam",
+      "viva",
+      "schedule",
+      "lab",
+      "department"
+    ],
+    "paraphrases": [
+      "How do I find the date of my lab exam?",
+      "When is the practical viva timetable released?"
+    ]
+  },
+  {
+    "id": "FAQ060",
+    "category": "Examination",
+    "question": "I lost my marksheet. How do I get a duplicate copy?",
+    "answer": "Apply to the examination branch with an affidavit, a copy of your ID and the sample duplicate marksheet fee of INR 500. Duplicate marksheets are issued after verification, usually within seven working days.",
+    "keywords": [
+      "marksheet",
+      "duplicate",
+      "lost",
+      "copy",
+      "certificate",
+      "exam"
+    ],
+    "paraphrases": [
+      "Can I get another copy of my grade sheet?",
+      "What is the procedure for a replacement transcript of marks?"
+    ]
+  },
+  {
+    "id": "FAQ061",
+    "category": "Attendance",
+    "question": "What is the minimum attendance required to sit for exams?",
+    "answer": "Students must maintain at least 75 percent attendance in each subject to be eligible for end-semester examinations in this sample policy. Attendance is calculated separately for theory, practical and tutorial hours.",
+    "keywords": [
+      "attendance",
+      "minimum",
+      "75",
+      "required",
+      "eligibility",
+      "exam"
+    ],
+    "paraphrases": [
+      "How much attendance do I need to be allowed into exams?",
+      "Is 70 percent attendance enough to write the exam?"
+    ]
+  },
+  {
+    "id": "FAQ062",
+    "category": "Attendance",
+    "question": "Can I get attendance shortage condoned?",
+    "answer": "Shortage up to 10 percent may be condoned by the dean on medical or official-duty grounds, with documentary evidence submitted within seven days of returning. Shortage beyond 85 percent absence requires repeating the semester.",
+    "keywords": [
+      "attendance",
+      "shortage",
+      "condonation",
+      "medical",
+      "dean"
+    ],
+    "paraphrases": [
+      "Is there any relaxation if my attendance falls below 75 percent?",
+      "How do I appeal for low attendance?"
+    ]
+  },
+  {
+    "id": "FAQ063",
+    "category": "Attendance",
+    "question": "Where can I check my attendance online?",
+    "answer": "Attendance is visible in the student portal under the Academics section, updated by faculty at the end of each week. Students should report discrepancies to the subject teacher within three days.",
+    "keywords": [
+      "attendance",
+      "check",
+      "online",
+      "portal",
+      "percentage"
+    ],
+    "paraphrases": [
+      "How do I see how many classes I have attended?",
+      "Is there a website that shows my attendance record?"
+    ]
+  },
+  {
+    "id": "FAQ064",
+    "category": "Attendance",
+    "question": "How do I apply for medical leave so my attendance is not affected?",
+    "answer": "Submit a medical leave application with a doctor's certificate to the department office within three days of returning to class. Approved medical leave is recorded separately and considered during condonation.",
+    "keywords": [
+      "medical",
+      "leave",
+      "attendance",
+      "certificate",
+      "apply",
+      "sick"
+    ],
+    "paraphrases": [
+      "I was hospitalised, how do I inform the college about my absence?",
+      "Does sick leave count against attendance?"
+    ]
+  },
+  {
+    "id": "FAQ065",
+    "category": "Attendance",
+    "question": "My attendance is marked absent for a class I attended. How do I get it corrected?",
+    "answer": "Raise a correction request with the subject teacher within three working days, providing the date and period, and the teacher can update the register. Corrections are not accepted after the attendance freeze before examinations.",
+    "keywords": [
+      "attendance",
+      "correction",
+      "wrong",
+      "absent",
+      "marked",
+      "teacher"
+    ],
+    "paraphrases": [
+      "I was present but marked absent, what can I do?",
+      "How can a mistake in my attendance record be fixed?"
+    ]
+  },
+  {
+    "id": "FAQ066",
+    "category": "Attendance",
+    "question": "Does participating in sports or NSS count towards attendance?",
+    "answer": "Yes. Officially approved participation in sports, NSS, NCC or cultural events is treated as duty leave and added to attendance in this sample policy. Approval letters must be submitted to the department within a week.",
+    "keywords": [
+      "attendance",
+      "sports",
+      "nss",
+      "ncc",
+      "duty",
+      "leave",
+      "activity"
+    ],
+    "paraphrases": [
+      "Will I be marked present when I represent the college in a tournament?",
+      "Do cultural fest duties affect my class attendance?"
+    ]
+  },
+  {
+    "id": "FAQ067",
+    "category": "Attendance",
+    "question": "What happens if my attendance is below 75 percent?",
+    "answer": "Students below the threshold are not issued hall tickets until the shortage is condoned or the semester is repeated, in this sample policy. The department notifies affected students at least two weeks before exams.",
+    "keywords": [
+      "attendance",
+      "below",
+      "detained",
+      "hall ticket",
+      "shortage",
+      "consequence"
+    ],
+    "paraphrases": [
+      "Will I be stopped from writing exams for low attendance?",
+      "What is the punishment for poor class attendance?"
+    ]
+  },
+  {
+    "id": "FAQ068",
+    "category": "Attendance",
+    "question": "How is attendance calculated for a subject with theory and lab?",
+    "answer": "Theory and practical attendance are tracked separately, and the lower of the two is used for eligibility in this sample rule. Combined attendance is shown on the portal with a subject-wise breakdown.",
+    "keywords": [
+      "attendance",
+      "calculation",
+      "theory",
+      "lab",
+      "practical",
+      "subject"
+    ],
+    "paraphrases": [
+      "Is lab attendance counted with lectures?",
+      "How is my subject attendance percentage computed?"
+    ]
+  },
+  {
+    "id": "FAQ069",
+    "category": "Attendance",
+    "question": "What is the penalty for proxy attendance?",
+    "answer": "Proxy attendance by or for another student is treated as a disciplinary offence and can lead to suspension from classes for a week plus an entry in the conduct record. Faculty may also cancel the attendance of the entire class for that period.",
+    "keywords": [
+      "proxy",
+      "attendance",
+      "penalty",
+      "discipline",
+      "punishment"
+    ],
+    "paraphrases": [
+      "What happens if a friend signs for me in class?",
+      "Is marking attendance for someone else allowed?"
+    ]
+  },
+  {
+    "id": "FAQ070",
+    "category": "Attendance",
+    "question": "How do I get an attendance certificate for my scholarship application?",
+    "answer": "Request a signed attendance report from the department office, which is issued on letterhead within two working days. Scholarships usually require attendance above the minimum threshold, so clear any shortage first.",
+    "keywords": [
+      "attendance",
+      "certificate",
+      "report",
+      "scholarship",
+      "document"
+    ],
+    "paraphrases": [
+      "Where can I obtain proof of my class attendance for a form?",
+      "Can the college issue an attendance letter for a scholarship?"
+    ]
+  },
+  {
+    "id": "FAQ071",
+    "category": "Scholarships",
+    "question": "When is the scholarship application deadline?",
+    "answer": "In this sample calendar, scholarship applications open in July and close on 31 August each academic year. Late applications are considered only if the funding agency extends its portal deadline.",
+    "keywords": [
+      "scholarship",
+      "deadline",
+      "application",
+      "date",
+      "close"
+    ],
+    "paraphrases": [
+      "By what date do I need to apply for financial aid?",
+      "When does the scholarship window shut?"
+    ]
+  },
+  {
+    "id": "FAQ072",
+    "category": "Scholarships",
+    "question": "What are the eligibility criteria for the merit scholarship?",
+    "answer": "The sample merit scholarship requires a CGPA of at least 8.5 in the previous academic year, no active backlogs and attendance above 75 percent. Family income limits apply to the need-cum-merit variant.",
+    "keywords": [
+      "scholarship",
+      "eligibility",
+      "merit",
+      "cgpa",
+      "criteria",
+      "income"
+    ],
+    "paraphrases": [
+      "What marks do I need to qualify for a scholarship?",
+      "Am I eligible for financial aid with a 8.0 CGPA?"
+    ]
+  },
+  {
+    "id": "FAQ073",
+    "category": "Scholarships",
+    "question": "Which documents are required for a scholarship application?",
+    "answer": "Submit the application form, previous year marksheet, income certificate, bank passbook copy, attendance certificate and a passport photo in this sample checklist. Applicants from reserved categories also submit their category certificate.",
+    "keywords": [
+      "scholarship",
+      "documents",
+      "required",
+      "income certificate",
+      "marksheet",
+      "apply"
+    ],
+    "paraphrases": [
+      "What paperwork must I attach to the scholarship form?",
+      "Which proofs are needed for financial aid?"
+    ]
+  },
+  {
+    "id": "FAQ074",
+    "category": "Scholarships",
+    "question": "How much money does the merit scholarship provide?",
+    "answer": "For demonstration purposes the merit scholarship covers 50 percent of tuition fees, and the top three rank holders receive an additional book grant of INR 10,000. Actual amounts depend on the funding agency.",
+    "keywords": [
+      "scholarship",
+      "amount",
+      "money",
+      "merit",
+      "tuition",
+      "grant"
+    ],
+    "paraphrases": [
+      "What is the value of the scholarship award?",
+      "How much fee concession do toppers get?"
+    ]
+  },
+  {
+    "id": "FAQ075",
+    "category": "Scholarships",
+    "question": "Is there financial aid for students from low-income families?",
+    "answer": "Yes. The sample need-based grant offers up to 75 percent tuition waiver for families with annual income below INR 3,00,000, subject to verification. Recipients must maintain satisfactory attendance and progress.",
+    "keywords": [
+      "financial",
+      "aid",
+      "need",
+      "poor",
+      "income",
+      "grant",
+      "waiver"
+    ],
+    "paraphrases": [
+      "Can I get help paying fees if I cannot afford them?",
+      "Is there a scholarship for economically weaker students?"
+    ]
+  },
+  {
+    "id": "FAQ076",
+    "category": "Scholarships",
+    "question": "When is the scholarship amount credited to my account?",
+    "answer": "Approved scholarship amounts are typically disbursed within 60 days of the sanction order, directly to the student's bank account linked to the portal. Delays usually occur when bank details are incorrect.",
+    "keywords": [
+      "scholarship",
+      "disbursement",
+      "credited",
+      "bank",
+      "payment",
+      "when"
+    ],
+    "paraphrases": [
+      "How long does it take for scholarship money to arrive?",
+      "Why has the scholarship not reached my bank account yet?"
+    ]
+  },
+  {
+    "id": "FAQ077",
+    "category": "Scholarships",
+    "question": "Do I have to reapply for the scholarship every year?",
+    "answer": "Yes, renewal is required annually in this sample policy, with proof of continued eligibility such as the latest marksheet and attendance record. Renewal applications open with the main scholarship cycle in July.",
+    "keywords": [
+      "scholarship",
+      "renew",
+      "yearly",
+      "reapply",
+      "renewal"
+    ],
+    "paraphrases": [
+      "Is the scholarship automatically continued to the next year?",
+      "What is the process to keep my financial aid?"
+    ]
+  },
+  {
+    "id": "FAQ078",
+    "category": "Scholarships",
+    "question": "How can I track the status of my scholarship application?",
+    "answer": "The scholarship section of the student portal shows each application's status: submitted, under verification, sanctioned or rejected. For delays, contact the scholarship cell with your application number.",
+    "keywords": [
+      "scholarship",
+      "status",
+      "track",
+      "application",
+      "pending"
+    ],
+    "paraphrases": [
+      "Where do I see whether my scholarship was approved?",
+      "How do I check if my aid application is being processed?"
+    ]
+  },
+  {
+    "id": "FAQ079",
+    "category": "Scholarships",
+    "question": "Are minority and SC/ST scholarships available through the college?",
+    "answer": "Government minority and SC/ST scholarships are facilitated through the national scholarship portal, and the college scholarship cell verifies applications in this sample process. Students apply on the government portal and upload the college verification form.",
+    "keywords": [
+      "minority",
+      "sc",
+      "st",
+      "scholarship",
+      "government",
+      "reserved"
+    ],
+    "paraphrases": [
+      "Is there a special scholarship for minority students?",
+      "How do SC students apply for government financial aid?"
+    ]
+  },
+  {
+    "id": "FAQ080",
+    "category": "Scholarships",
+    "question": "Is there a sports scholarship or hostel fee waiver?",
+    "answer": "The sample sports scholarship offers a 40 percent hostel fee waiver to students who represent the university at state or national level, with a recommendation from the sports department. Applications are reviewed each semester.",
+    "keywords": [
+      "sports",
+      "scholarship",
+      "hostel",
+      "waiver",
+      "athlete",
+      "fee"
+    ],
+    "paraphrases": [
+      "Can athletes get a discount on hostel charges?",
+      "Is there financial support for students who play for the university team?"
+    ]
+  },
+  {
+    "id": "FAQ081",
+    "category": "Academic Information",
+    "question": "How do I register for courses at the start of a semester?",
+    "answer": "Course registration is done on the student portal during the registration window announced in the academic calendar, typically the first week of the semester. Students select core courses plus the required number of electives and confirm with their advisor.",
+    "keywords": [
+      "course",
+      "registration",
+      "semester",
+      "enroll",
+      "portal",
+      "subjects"
+    ],
+    "paraphrases": [
+      "What is the procedure for signing up for classes each term?",
+      "When do I choose my subjects for the new semester?"
+    ]
+  },
+  {
+    "id": "FAQ082",
+    "category": "Academic Information",
+    "question": "What is the last date to add or drop a course?",
+    "answer": "In this sample academic calendar, courses may be added or dropped within the first two weeks of the semester without a grade penalty. Changes after that window require dean approval and appear as a withdrawal on the transcript.",
+    "keywords": [
+      "add",
+      "drop",
+      "course",
+      "deadline",
+      "withdraw",
+      "change"
+    ],
+    "paraphrases": [
+      "Can I change my optional subject after classes begin?",
+      "How long do I have to drop a subject without it showing on my marksheet?"
+    ]
+  },
+  {
+    "id": "FAQ083",
+    "category": "Academic Information",
+    "question": "Where can I download the syllabus for my subjects?",
+    "answer": "The official syllabus for every course is published on the department website and in the student portal's Academics section at the start of each academic year. Printed copies are also available in the department office.",
+    "keywords": [
+      "syllabus",
+      "download",
+      "course",
+      "subject",
+      "curriculum"
+    ],
+    "paraphrases": [
+      "How do I find out what topics are covered in a subject?",
+      "Where is the course outline available?"
+    ]
+  },
+  {
+    "id": "FAQ084",
+    "category": "Academic Information",
+    "question": "How many credits do I need to graduate?",
+    "answer": "In this sample program structure, a four-year undergraduate degree requires 160 credits, including 20 credits of electives and a final-year project. Students should track their credit summary with their academic advisor each semester.",
+    "keywords": [
+      "credits",
+      "graduate",
+      "degree",
+      "requirement",
+      "total"
+    ],
+    "paraphrases": [
+      "What is the total number of credits needed to complete my degree?",
+      "How many credits are left before I can graduate?"
+    ]
+  },
+  {
+    "id": "FAQ085",
+    "category": "Academic Information",
+    "question": "How is CGPA calculated?",
+    "answer": "CGPA is the credit-weighted average of grade points across all completed semesters, where each course's grade point is multiplied by its credits. The formula and grade-to-point mapping are printed on the back of every marksheet.",
+    "keywords": [
+      "cgpa",
+      "gpa",
+      "calculate",
+      "grade",
+      "average",
+      "marks"
+    ],
+    "paraphrases": [
+      "How do they compute my overall grade average?",
+      "What is the formula for CGPA?"
+    ]
+  },
+  {
+    "id": "FAQ086",
+    "category": "Academic Information",
+    "question": "Where can I see the academic calendar for the year?",
+    "answer": "The academic calendar listing semester start and end dates, holidays, examination periods and result dates is published on the university website before the session begins. A PDF copy is also shared on the student portal.",
+    "keywords": [
+      "academic",
+      "calendar",
+      "dates",
+      "semester",
+      "holiday",
+      "schedule"
+    ],
+    "paraphrases": [
+      "Where do I find the list of important college dates for this year?",
+      "When does the next semester start?"
+    ]
+  },
+  {
+    "id": "FAQ087",
+    "category": "Academic Information",
+    "question": "Can I change my branch or department after the first year?",
+    "answer": "Branch change is permitted after the first year only for students in the top 10 percent of their batch and subject to seat availability, in this sample policy. Applications are invited once, immediately after first-year results.",
+    "keywords": [
+      "branch",
+      "change",
+      "department",
+      "transfer",
+      "switch",
+      "stream"
+    ],
+    "paraphrases": [
+      "Is it possible to move to another engineering branch in second year?",
+      "How do I apply to change my major?"
+    ]
+  },
+  {
+    "id": "FAQ088",
+    "category": "Academic Information",
+    "question": "How do I choose my elective subjects?",
+    "answer": "Electives are selected through the portal during the registration window, and popular courses fill on a first-come basis. The elective list with prerequisites is published by the department a week before registration opens.",
+    "keywords": [
+      "elective",
+      "choose",
+      "optional",
+      "subject",
+      "selection"
+    ],
+    "paraphrases": [
+      "What is the process for picking optional courses?",
+      "When do I select my open elective?"
+    ]
+  },
+  {
+    "id": "FAQ089",
+    "category": "Academic Information",
+    "question": "How do I request an official transcript?",
+    "answer": "Apply at the examination branch with the transcript request form, a copy of your marksheets and the sample fee of INR 1,000 for the first copy. Official transcripts are issued in sealed envelopes within ten working days.",
+    "keywords": [
+      "transcript",
+      "official",
+      "request",
+      "documents",
+      "records",
+      "apply"
+    ],
+    "paraphrases": [
+      "How can I get a certified record of all my grades?",
+      "What is the procedure for a transcript for higher studies?"
+    ]
+  },
+  {
+    "id": "FAQ090",
+    "category": "Academic Information",
+    "question": "How do I meet my academic advisor?",
+    "answer": "Each student is assigned a faculty advisor at admission; the advisor's name and office hours are listed on the department notice board and portal. Advising sessions are scheduled at least once per semester for course planning.",
+    "keywords": [
+      "advisor",
+      "academic",
+      "meeting",
+      "faculty",
+      "guidance",
+      "mentor"
+    ],
+    "paraphrases": [
+      "Who is my faculty mentor and when can I talk to them?",
+      "How can I get academic counselling about my courses?"
+    ]
+  },
+  {
+    "id": "FAQ091",
+    "category": "Administrative Services",
+    "question": "How do I apply for a bonafide certificate?",
+    "answer": "Submit the bonafide certificate request on the student portal or at the administrative office, stating the purpose. The certificate is issued within two working days and usually requires no fee for the first copy.",
+    "keywords": [
+      "bonafide",
+      "certificate",
+      "apply",
+      "student",
+      "proof"
+    ],
+    "paraphrases": [
+      "Where can I get a letter proving I am a student here?",
+      "What is the procedure for a bonafide document for a bank?"
+    ]
+  },
+  {
+    "id": "FAQ092",
+    "category": "Administrative Services",
+    "question": "How do I obtain my transfer certificate?",
+    "answer": "Apply for the transfer certificate after clearing all dues, submitting the application with your ID card and the sample fee of INR 200. The certificate is issued within five working days after departmental clearance.",
+    "keywords": [
+      "transfer",
+      "certificate",
+      "tc",
+      "leaving",
+      "apply",
+      "clearance"
+    ],
+    "paraphrases": [
+      "What is the process to get a TC when leaving college?",
+      "Where do I request a school leaving certificate?"
+    ]
+  },
+  {
+    "id": "FAQ093",
+    "category": "Administrative Services",
+    "question": "How do I get a migration certificate?",
+    "answer": "Migration certificates are issued by the registrar's office on application with your final marksheet and transfer certificate, after paying the sample fee of INR 500. Processing normally takes seven working days.",
+    "keywords": [
+      "migration",
+      "certificate",
+      "university",
+      "apply",
+      "registrar"
+    ],
+    "paraphrases": [
+      "I need a migration document for another university, what do I do?",
+      "Where is the migration certificate issued?"
+    ]
+  },
+  {
+    "id": "FAQ094",
+    "category": "Administrative Services",
+    "question": "Can I get a character certificate from the college?",
+    "answer": "Yes. Apply at the administrative office with your student ID and a self-declaration of good conduct, and the character certificate is issued within three working days in this sample process. It is generally valid for six months.",
+    "keywords": [
+      "character",
+      "certificate",
+      "conduct",
+      "apply",
+      "administrative"
+    ],
+    "paraphrases": [
+      "How do I obtain a good conduct letter?",
+      "Where can I request a character reference from the college?"
+    ]
+  },
+  {
+    "id": "FAQ095",
+    "category": "Administrative Services",
+    "question": "How do I get a no-objection certificate for an internship?",
+    "answer": "Submit the internship offer letter with the NOC request form to your department, and the signed NOC is issued within two working days in this sample process. Summer internships are additionally recorded for credit transfer.",
+    "keywords": [
+      "noc",
+      "no objection",
+      "internship",
+      "certificate",
+      "department"
+    ],
+    "paraphrases": [
+      "I need college permission for an outside internship, how do I get it?",
+      "Where do I apply for an NOC letter?"
+    ]
+  },
+  {
+    "id": "FAQ096",
+    "category": "Administrative Services",
+    "question": "Can the registrar attest copies of my documents?",
+    "answer": "The registrar's office attests copies of marksheets, degree certificates and ID cards after verification against original documents, free for up to five pages per semester. Attestation is usually completed the same day.",
+    "keywords": [
+      "attestation",
+      "documents",
+      "registrar",
+      "verification",
+      "copies",
+      "stamp"
+    ],
+    "paraphrases": [
+      "How do I get my certificates officially stamped by the college?",
+      "Does the university certify photocopies of documents?"
+    ]
+  },
+  {
+    "id": "FAQ097",
+    "category": "Administrative Services",
+    "question": "How do I register a grievance or complaint about a department?",
+    "answer": "Use the online grievance portal or submit a written complaint to the dean of student welfare, including your roll number and relevant facts. Grievances are acknowledged within three working days and reviewed by the committee fortnightly.",
+    "keywords": [
+      "grievance",
+      "complaint",
+      "portal",
+      "dean",
+      "register",
+      "issue"
+    ],
+    "paraphrases": [
+      "Where can I file an official complaint against a department?",
+      "How do I raise a formal issue with the administration?"
+    ]
+  },
+  {
+    "id": "FAQ098",
+    "category": "Administrative Services",
+    "question": "I forgot my student portal password. How do I reset it?",
+    "answer": "Use the 'Forgot Password' link on the portal login page and verify through the registered email or mobile number. If the reset link does not arrive, contact the IT helpdesk with your roll number and student ID.",
+    "keywords": [
+      "password",
+      "reset",
+      "portal",
+      "login",
+      "forgot",
+      "account"
+    ],
+    "paraphrases": [
+      "I cannot log in to the student website, how do I recover my account?",
+      "Who helps with a locked university email account?"
+    ]
+  },
+  {
+    "id": "FAQ099",
+    "category": "Administrative Services",
+    "question": "How do I get a duplicate degree certificate?",
+    "answer": "File a police complaint or a notarised affidavit for the lost document, then apply to the registrar with the duplicate degree application and the sample fee of INR 1,500. Duplicate convocation certificates are issued after verification, typically within 15 working days.",
+    "keywords": [
+      "degree",
+      "duplicate",
+      "certificate",
+      "lost",
+      "registrar",
+      "convocation"
+    ],
+    "paraphrases": [
+      "My graduation certificate is missing, can I get another one?",
+      "What is the procedure to replace a lost degree?"
+    ]
+  },
+  {
+    "id": "FAQ100",
+    "category": "Administrative Services",
+    "question": "My date of birth is printed incorrectly on my records. How can I correct it?",
+    "answer": "Submit a correction request to the registrar's office with the original birth certificate or class 10 certificate as proof, plus a written application signed by you and your guardian. Corrections are verified against admission records and updated within ten working days.",
+    "keywords": [
+      "date of birth",
+      "correction",
+      "records",
+      "registrar",
+      "dob",
+      "error"
+    ],
+    "paraphrases": [
+      "How can I fix a wrong birth date in my college documents?",
+      "Where do I apply to correct personal details in university records?"
+    ]
+  }
+]
