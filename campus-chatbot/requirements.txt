@@ -8,9 +8,6 @@ streamlit>=1.38,<2.0
 sentence-transformers>=3.0,<7.0
 # NOTE: sentence-transformers installs PyTorch (CPU wheel) automatically.
 
-# --- Vector store ----------------------------------------------------------
-chromadb>=1.0,<2.0
-
 # --- Classical retrieval / classical ML ------------------------------------
 scikit-learn>=1.4,<2.0
 numpy>=1.26,<3.0
