@@ -824,7 +824,7 @@ a{ color:inherit; text-decoration:none; }
      ?app=<url> or ?port=<n> wins; otherwise, on a local copy, the first live
      Streamlit port; otherwise the default. Detection is skipped on any hosted
      copy, so a public page never scans the visitor's machine.                 */
-  var DEFAULT_APP = "http://localhost:8501/";
+  var DEFAULT_APP = "https://campus-chatbot-myptvaappa2y72gewxbvlwk.streamlit.app/";
   var APP_PORTS = [8501, 8502, 8503];
   var appLinks = document.querySelectorAll("[data-app-link]");
 
@@ -862,7 +862,7 @@ a{ color:inherit; text-decoration:none; }
   }
 
   var override = readAppParam();
-  setApp(override || DEFAULT_APP);
+  setApp(override || (isLocalPage() ? "http://localhost:8501/" : DEFAULT_APP));
 
   if (!override && isLocalPage()) {
     var candidates = APP_PORTS
