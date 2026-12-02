@@ -124,10 +124,10 @@ pip install streamlit scikit-learn sentence-transformers torch numpy pandas plot
 ### 5. Run the Application
 
 ```bash
-streamlit run <entry_file>.py
+streamlit run app.py
 ```
 
-Replace `<entry_file>.py` with the actual Streamlit application entry-point filename.
+The application entry point is `campus-chatbot/app.py`.
 
 ### 6. Run Tests
 
@@ -173,3 +173,8 @@ It also provides a practical comparison of different retrieval algorithms based 
 **Developed as an academic project to explore AI, NLP, and semantic search.**
 
 GitHub Repository: https://github.com/rajdwivedi5824-oss/Campus-ChatBot
+
+
+## Deployment
+
+This project is a Streamlit application and cannot be deployed as a Vercel Python Function. Deploy it with [Streamlit Community Cloud](https://share.streamlit.io/) using `campus-chatbot/app.py` as the main file. See [DEPLOYMENT.md](DEPLOYMENT.md) for the exact steps and hosting limitations.
